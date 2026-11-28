@@ -18,3 +18,16 @@
 .project-source-link{border:1px solid #507768;color:#d7eee2;padding:10px 12px}
 .project-source-link:hover{background:#244337}
 @media(max-width:380px){.project-actions{grid-template-columns:1fr}.project-demo-link,.project-source-link{width:100%}}
+
+
+/* Technical writing */
+.articles-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.article-card{display:flex;flex-direction:column;align-items:flex-start;min-height:295px;padding:32px;border:1px solid #365b53;border-radius:9px;background:linear-gradient(145deg,#142c2d,#111c2b 75%);transition:border-color .2s,transform .2s}
+.article-card:hover{border-color:#79b59a;transform:translateY(-4px)}
+.article-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;color:var(--accent);font:600 10px var(--mono);letter-spacing:.07em}
+.article-meta span:last-child{font-size:20px}
+.article-card h3{font:600 clamp(23px,2.5vw,31px)/1.25 var(--display);letter-spacing:-.035em;margin:26px 0 12px}
+.article-card p{color:var(--muted);font-size:14px;line-height:1.75;margin:0 0 26px}
+.article-read{display:inline-flex;align-items:center;gap:15px;margin-top:auto;padding:10px 0;border-bottom:1px solid #5c937c;color:var(--accent);font:600 12px var(--mono)}
+.article-read:hover{color:#c6ffdf}
+@media(max-width:680px){.articles-grid{grid-template-columns:1fr}.article-card{min-height:0;padding:25px}.article-card h3{font-size:25px}}
