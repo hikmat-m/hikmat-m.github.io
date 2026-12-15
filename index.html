@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090e19">
+  <meta name="theme-color" content="#f2eee3">
   <meta name="description" content="Hikmat Mammadli — CRTA-certified and focused on penetration testing. Explore offensive security projects, hands-on labs, research and experience.">
   <meta property="og:title" content="Hikmat Mammadli | Offensive Security Portfolio">
   <meta property="og:description" content="CRTA-certified · Security tooling · Hands-on learning · Research">
@@ -11,97 +11,558 @@
   <meta property="og:url" content="https://hikmat-m.github.io/">
   <title>Hikmat Mammadli — Offensive Security Portfolio</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
-  <header class="site-header">
+
+  <header class="site-header" id="top">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">H<span class="brand-dot">.</span></span><span>HIKMAT / SECURITY</span></a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      <a class="brand" href="#home" aria-label="Hikmat Mammadli — home">
+        <span class="brand-mark" aria-hidden="true">H<span class="brand-dot" style="display:inline-block;transform:translateY(-0.5em)">.</span></span>
+        <span class="brand-text">
+          <span class="brand-name">HIKMAT MAMMADLI</span>
+          <span class="brand-sub">OFFENSIVE SECURITY / PORTFOLIO</span>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
       <div class="nav-links" id="nav-links">
-        <a href="#about">About</a><a href="#certifications">Certifications</a><a href="#projects">Projects</a><a href="#learning">Labs</a><a href="#articles">Writing</a><a href="#research">Research</a><a href="#experience">Background</a>
-        <a class="nav-contact" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#certifications">Certifications</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#learning">Labs</a>
+        <a class="nav-link" href="#articles">Writing</a>
+        <a class="nav-link" href="#research">Research</a>
+        <a class="nav-link" href="#experience">Background</a>
+        <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
+    <span class="scroll-progress" aria-hidden="true"></span>
   </header>
+
   <main id="main">
-    <section id="home" class="hero container">
-      <div class="hero-content">
-        <div class="eyebrow"><span class="status-dot"></span> CRTA-CERTIFIED <span class="eyebrow-divider">/</span> BAKU, AZERBAIJAN</div>
-        <p class="hero-overline">Hello, I'm</p>
-        <h1>Hikmat<br><span>Mammadli<span class="period">.</span></span></h1>
-        <p class="hero-lead">Building, breaking, and understanding systems <em>responsibly.</em></p>
-        <p class="hero-description">Computer Engineering graduate focused on penetration testing, web application security, and practical offensive security research. I build tools, work through hands-on labs, and document what I learn.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button button-outline" href="https://github.com/hikmat-m" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-micro"><span><span class="micro-line"></span> LEARN</span><span>BUILD</span><span>DOCUMENT</span><span>IMPROVE</span></div>
-      </div>
-      <div class="hero-aside" aria-label="Portfolio overview">
-        <div class="terminal"><div class="terminal-bar"><div class="terminal-dots"><i></i><i></i><i></i></div><span>profile.sh</span><span>~/security</span></div>
-          <div class="terminal-body"><p><span class="term-green">➜</span> <span class="term-muted">~</span> whoami</p><p class="terminal-output">hikmat-m <span class="term-muted">// security learner & builder</span></p><p><span class="term-green">➜</span> <span class="term-muted">~</span> cat focus.txt</p><p class="terminal-output"><span class="term-cyan">01</span> web application security<br><span class="term-cyan">02</span> penetration testing<br><span class="term-cyan">03</span> Python security tooling<br><span class="term-cyan">04</span> hands-on research</p><p><span class="term-green">➜</span> <span class="term-muted">~</span> echo $APPROACH</p><p class="terminal-output">"Curiosity. Methodology. Ethics."<span class="cursor">▋</span></p></div>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-pill"><i aria-hidden="true"></i> CRTA-certified</span>
+            <span>Baku, Azerbaijan</span>
+            <span class="eyebrow-time">UTC+4</span>
+          </p>
+          <h1 class="hero-title">
+            <span class="hero-greeting">Hello, I'm</span>
+            <span class="hero-name">Hikmat</span>
+            <span class="hero-name hero-name-alt">Mammadli<span class="dot">.</span></span>
+          </h1>
+          <p class="hero-lead">I <em>build</em>, <em>break</em>, and understand systems <span class="hl">responsibly.</span></p>
+          <p class="hero-desc">Computer Engineering graduate focused on penetration testing, web application security, and practical offensive security research. I build tools, work through hands-on labs, and document what I learn.</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-outline" href="https://github.com/hikmat-m" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        <div class="aside-foot"><span>PORTFOLIO / 2026</span><span>SCROLL TO EXPLORE ↓</span></div>
+
+        <aside class="hero-aside" aria-label="Candidate profile">
+          <div class="file-wrap">
+            <div class="file-seal" aria-hidden="true">
+              <svg viewBox="0 0 120 120" role="presentation">
+                <defs>
+                  <path id="seal-ring" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"/>
+                </defs>
+                <circle cx="60" cy="60" r="58" fill="#d9ff43"/>
+                <circle cx="60" cy="60" r="31" fill="none" stroke="#111310" stroke-width="1.2"/>
+                <text font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="600" fill="#111310" letter-spacing="1.25">
+                  <textPath href="#seal-ring" startOffset="0">CRTA CERTIFIED • CYBERWARFARE LABS • </textPath>
+                </text>
+                <text x="60" y="57" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="600" font-size="17" fill="#111310">CRTA</text>
+                <path d="M52 67l5 5 11-12" fill="none" stroke="#111310" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="file-card">
+              <div class="file-top">
+                <span>File no. 001 / 2026</span>
+                <span class="file-open"><i aria-hidden="true"></i>Open to junior pentest roles</span>
+              </div>
+              <div class="file-id">
+                <div>
+                  <span class="file-label">Subject</span>
+                  <p class="file-name">Hikmat<br>Mammadli</p>
+                  <p class="file-role">Offensive security practitioner</p>
+                </div>
+                <svg class="file-finger" viewBox="0 0 100 110" aria-hidden="true">
+                  <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round">
+                    <path d="M20 94c10-22 14-38 14-51 0-11 7-19 17-19s17 8 17 20c0 15-4 35-12 54"/>
+                    <path d="M32 99c7-19 10-33 10-47 0-8 4-13 9-13s9 5 9 14c0 12-3 28-8 45"/>
+                    <path d="M44 101c4-14 6-26 6-39 0-5 1-8 3-8s3 3 3 8c0 10-1 20-4 32"/>
+                    <path d="M10 78c5-13 7-25 7-37 0-17 10-28 24-28 5 0 9 1 13 3"/>
+                    <path d="M87 56c0 14-3 29-9 44"/>
+                  </g>
+                </svg>
+              </div>
+              <dl class="file-rows">
+                <div class="file-row"><dt>Based in</dt><dd>Baku, Azerbaijan</dd></div>
+                <div class="file-row"><dt>Credential</dt><dd>CRTA — CyberWarFare Labs</dd></div>
+                <div class="file-row"><dt>Focus</dt><dd>Pen testing · Web app security</dd></div>
+                <div class="file-row"><dt>Toolkit</dt><dd>Python · Linux · Docker</dd></div>
+              </dl>
+              <div class="file-foot">
+                <span><b aria-hidden="true">➜</b> echo $APPROACH</span>
+                <span class="file-quote">"Curiosity. Methodology. Ethics."</span>
+              </div>
+            </div>
+          </div>
+        </aside>
       </div>
-    </section>
-    <div class="section-rule container"><span>01 — INTRODUCTION</span><span>WHO I AM</span></div>
-    <section id="about" class="section container about-grid">
-      <div><p class="section-kicker">/ ABOUT ME</p><h2>Security is a process.<br><span class="muted-heading">I enjoy the details.</span></h2></div>
-      <div class="about-copy"><p>I completed six months of Red Team training at the <strong>Azerbaijan Cyber Security Center</strong> in December 2026.</p><p>My interests sit at the intersection of <strong>web security, networking, Python development, and security research</strong>. Outside of coursework, I build educational tools and work through authorized practice environments on Hack The Box and TryHackMe.</p><p>My earlier experience in data stewardship and project coordination also shaped how I approach investigation, documentation, and communication.</p><div class="skill-tags" aria-label="Areas of focus"><span>Penetration testing</span><span>Web application security</span><span>Python</span><span>Linux</span><span>Docker</span><span>Network analysis</span><span>Security research</span></div></div>
-    </section>
-    <div class="section-rule container"><span>02 — CERTIFICATION</span><span>PROFESSIONAL CREDENTIAL</span></div>
-    <section id="certifications" class="section container">
-      <div class="section-heading"><div><p class="section-kicker">/ CERTIFICATIONS</p><h2>Validated skills.<br><span class="muted-heading">Continued learning.</span></h2></div><p>Professional certification marking a milestone in my practical offensive security development.</p></div>
-      <article class="certification-card">
-        <div class="certification-mark" aria-hidden="true">CRTA<span>↗</span></div>
-        <div class="certification-content">
-          <span class="research-year">CYBERWARFARE LABS · ISSUED DECEMBER 2026</span>
-          <h3>Certified Red Team Analyst (CRTA)</h3>
-          <p>Earned the Certified Red Team Analyst credential from CyberWarFare Labs.</p>
-          <div class="certification-meta"><span>Credential ID: 6b1a5be1ba125e8c16d0f1dd</span><a href="https://labs.cyberwarfare.live/credential/achievement/6b1a5be1ba125e8c16d0f1dd" target="_blank" rel="noopener noreferrer">Verify credential ↗</a></div>
+
+      <div class="container hero-strip">
+        <span>Portfolio / 2026</span>
+        <span>Scroll to explore <span aria-hidden="true">↓</span></span>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span class="ticker-item">Penetration testing</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Web application security</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Python security tooling</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Security research</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Hands-on labs</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Docker</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Linux</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Network analysis</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Technical writing</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">CTF challenges</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Authorized practice</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Continuous learning</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Offensive security</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Documented learning</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+          </div>
+          <div class="ticker-group">
+            <span class="ticker-item">Penetration testing</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Web application security</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Python security tooling</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Security research</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Hands-on labs</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Docker</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Linux</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Network analysis</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Technical writing</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">CTF challenges</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Authorized practice</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Continuous learning</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Offensive security</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+            <span class="ticker-item">Documented learning</span><svg class="ticker-star" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8"/></svg>
+          </div>
         </div>
-      </article>
-    </section>
-    <div class="section-rule container"><span>03 — SELECTED WORK</span><span>BUILT BY ME</span></div>
-    <section id="projects" class="section container">
-      <div class="section-heading"><div><p class="section-kicker">/ PROJECTS</p><h2>Tools, not just<br><span class="muted-heading">talk.</span></h2></div><p>Original projects that reflect how I learn: by building useful, focused tools and exploring technical problems.</p></div>
-      <div class="projects-grid">
-        <article class="project-card featured"><div class="project-top"><span class="project-index">01 / FEATURED PROJECT</span><span class="project-symbol" aria-hidden="true">⌘</span></div><div><p class="project-category">LAB AUTOMATION · PYTHON</p><h3>weblab-ctl</h3><p>A Python CLI for starting and managing intentionally vulnerable web application labs using Docker, with local hostname configuration and YAML-based settings. Supports Juice Shop, DVWA, WebGoat, and Mutillidae II.</p></div><div class="project-bottom"><div class="mini-tags"><span>Python</span><span>Docker</span><span>CLI</span></div><a class="arrow-link" href="https://github.com/hikmat-m/weblab-ctl" target="_blank" rel="noopener noreferrer" aria-label="View weblab-ctl on GitHub">↗</a></div></article>
-        <article class="project-card project-card-live"><div class="project-top"><span class="project-index">02 / LIVE WEB APP</span><span class="project-symbol" aria-hidden="true">{ }</span></div><div><p class="project-category">WEB SECURITY · FASTAPI</p><h3>Payload<br>Obfuscator</h3><p>An educational web application for exploring command obfuscation and filter-bypass techniques in authorized labs. Includes transformations, chaining, export, and a REST API. It does not execute payloads.</p></div><div class="project-bottom project-bottom-live"><div class="mini-tags"><span>Python</span><span>FastAPI</span><span>REST API</span></div><div class="project-actions"><a class="project-demo-link" href="https://hikmat-payload-obfuscator.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Launch Payload Obfuscator live application">Launch live app <span aria-hidden="true">↗</span></a><a class="project-source-link" href="https://github.com/hikmat-m/payload-obfuscator" target="_blank" rel="noopener noreferrer" aria-label="View Payload Obfuscator source code on GitHub">View source <span aria-hidden="true">↗</span></a></div></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-index">03 / CRYPTOGRAPHY</span><span class="project-symbol" aria-hidden="true">#</span></div><div><p class="project-category">CRYPTANALYSIS · PYTHON</p><h3>Vigenère<br>Cryptanalysis</h3><p>A dependency-free Python CLI for known-plaintext Vigenère cipher analysis and key recovery, designed for educational cryptography and CTF challenges.</p></div><div class="project-bottom"><div class="mini-tags"><span>Python</span><span>Cryptography</span><span>CTF</span></div><a class="arrow-link" href="https://github.com/hikmat-m/vigenere-known-plaintext" target="_blank" rel="noopener noreferrer" aria-label="View Vigenère Cryptanalysis on GitHub">↗</a></div></article>
       </div>
-      <a class="text-link" href="https://github.com/hikmat-m?tab=repositories" target="_blank" rel="noopener noreferrer">See more on GitHub <span aria-hidden="true">↗</span></a>
     </section>
-    <div class="section-rule container"><span>04 — PRACTICAL LEARNING</span><span>IN PROGRESS</span></div>
-    <section id="learning" class="section container">
-      <div class="section-heading"><div><p class="section-kicker">/ HANDS-ON LABS</p><h2>Learning by<br><span class="muted-heading">doing.</span></h2></div><p>My lab work is ongoing. Completed modules and rooms are distinct from training paths still in progress.</p></div>
-      <div class="lab-grid"><a class="lab-card" href="https://profile.hackthebox.com/profile/01a09188-1f31-706c-b85a-f3b800cbbb9e" target="_blank" rel="noopener noreferrer"><div class="lab-header"><span class="lab-icon">HTB<span class="period">.</span></span><span class="lab-arrow">↗</span></div><h3>Hack The Box</h3><p>Academy training in web requests, web applications, XSS, penetration testing fundamentals, and other topics. Working toward deeper web and infrastructure testing skills.</p><div class="lab-footer"><span>ACADEMY + PRACTICE</span><span>VIEW PROFILE</span></div></a>
-      <a class="lab-card" href="https://tryhackme.com/p/hmat" target="_blank" rel="noopener noreferrer"><div class="lab-header"><span class="lab-icon">THM<span class="period">.</span></span><span class="lab-arrow">↗</span></div><h3>TryHackMe</h3><p>Hands-on rooms and CTF-style challenges covering enumeration, Linux, web vulnerabilities, and problem solving. Continuing the Jr Penetration Tester learning path.</p><div class="lab-footer"><span>ROOMS + CHALLENGES</span><span>VIEW PROFILE</span></div></a></div>
-      <p class="fine-print">Training profiles reflect learning activity, not professional certifications or client engagements.</p>
+
+    <!-- ============ 01 ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="k-num">01</span> Profile <span class="k-sep">/</span> Who I am</p>
+          <h2 class="section-title">Security is a process.<br><em>I enjoy the details.</em></h2>
+          <p class="section-intro">A builder's mindset for offensive security — grounded in method, documentation, and responsible testing.</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">I completed six months of Red Team training at the <strong>Azerbaijan Cyber Security Center</strong> in December 2026.</p>
+            <p>My interests sit at the intersection of <strong>web security, networking, Python development, and security research</strong>. Outside of coursework, I build educational tools and work through authorized practice environments on Hack The Box and TryHackMe.</p>
+            <p>My earlier experience in data stewardship and project coordination also shaped how I approach investigation, documentation, and communication.</p>
+            <ul class="principles" aria-label="My approach">
+              <li><span>01</span> Curiosity</li>
+              <li><span>02</span> Methodology</li>
+              <li><span>03</span> Ethics</li>
+            </ul>
+          </div>
+
+          <aside class="focus-panel reveal" data-delay="1" aria-label="Areas of focus">
+            <div class="focus-head"><span>Areas of focus</span><span>(07)</span></div>
+            <ul class="focus-list">
+              <li><i>01</i><span>Penetration testing</span><b aria-hidden="true">✳</b></li>
+              <li><i>02</i><span>Web application security</span><b aria-hidden="true">✳</b></li>
+              <li><i>03</i><span>Python</span><b aria-hidden="true">✳</b></li>
+              <li><i>04</i><span>Linux</span><b aria-hidden="true">✳</b></li>
+              <li><i>05</i><span>Docker</span><b aria-hidden="true">✳</b></li>
+              <li><i>06</i><span>Network analysis</span><b aria-hidden="true">✳</b></li>
+              <li><i>07</i><span>Security research</span><b aria-hidden="true">✳</b></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
     </section>
-    <div class="section-rule container"><span>05 — TECHNICAL WRITING</span><span>ARTICLES</span></div>
-    <section id="articles" class="section container">
-      <div class="section-heading"><div><p class="section-kicker">/ TECHNICAL WRITING</p><h2>Notes from<br><span class="muted-heading">the field.</span></h2></div><p>Practical security writing, lessons from labs, and ideas worth documenting.</p></div>
-      <div class="articles-grid">
-        <article class="article-card">
-          <div class="article-meta"><span>MEDIUM · PENETRATION TESTING</span><span aria-hidden="true">↗</span></div>
-          <h3>I’m In. What’s Next? A Pentester’s Guide to High-Value Files After Initial Access</h3>
-          <p>A practical look at where to focus after gaining initial access during an authorized penetration test.</p>
-          <a class="article-read" href="https://medium.com/@hikmat.mammadlii/im-in-what-s-next-a-pentester-s-guide-to-high-value-files-after-initial-access-246a304f9993" target="_blank" rel="noopener noreferrer" aria-label="Read I'm In. What's Next? on Medium">Read article <span aria-hidden="true">↗</span></a>
+
+    <!-- ============ 02 CREDENTIAL ============ -->
+    <section class="section cert-section" id="certifications">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="k-num">02</span> Certifications</p>
+          <h2 class="section-title">Validated skills.<br><em>Continued learning.</em></h2>
+          <p class="section-intro">A professional certification marking a milestone in my practical offensive security development.</p>
+        </header>
+
+        <div class="credential-wrap reveal">
+          <article class="credential">
+            <div class="credential-stub">
+              <span class="stub-label">CyberWarFare Labs</span>
+              <div class="stub-mark" aria-hidden="true">CRTA<span>↗</span></div>
+              <div class="stub-foot"><span>Professional credential</span><span>Issued / Dec 2026</span></div>
+            </div>
+            <div class="credential-body">
+              <div class="credential-stamp" aria-hidden="true"><span>CRTA</span><small>DEC / 2026</small></div>
+              <span class="credential-overline">Professional certification · CyberWarFare Labs</span>
+              <h3>Certified Red Team Analyst (CRTA)</h3>
+              <p>Earned the Certified Red Team Analyst credential from CyberWarFare Labs.</p>
+              <div class="credential-meta">
+                <div class="credential-id">
+                  <span>Credential ID</span>
+                  <code>6b1a5be1ba125e8c16d0f1dd</code>
+                </div>
+                <a class="btn btn-dark" href="https://labs.cyberwarfare.live/credential/achievement/6b1a5be1ba125e8c16d0f1dd" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 PROJECTS ============ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="k-num">03</span> Selected work <span class="k-sep">/</span> Projects</p>
+          <h2 class="section-title">Tools, not just <em>talk.</em></h2>
+          <p class="section-intro">Original projects that reflect how I learn: by building useful, focused tools and exploring technical problems.</p>
+        </header>
+
+        <div class="project-list">
+          <!-- Project 01 -->
+          <article class="project reveal">
+            <div class="project-copy">
+              <div class="project-meta">
+                <span class="project-num">01</span>
+                <span class="project-badge">Featured project</span>
+                <span class="project-cat">Lab automation · Python</span>
+              </div>
+              <h3>weblab-ctl</h3>
+              <p>A Python CLI for starting and managing intentionally vulnerable web application labs using Docker, with local hostname configuration and YAML-based settings. Supports Juice Shop, DVWA, WebGoat, and Mutillidae II.</p>
+              <ul class="tags" aria-label="Technologies used">
+                <li>Python</li><li>Docker</li><li>CLI</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn-dark" href="https://github.com/hikmat-m/weblab-ctl" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="project-visual visual-terminal" aria-hidden="true">
+              <span class="visual-tag">Illustrative terminal</span>
+              <div class="term">
+                <div class="term-bar">
+                  <span class="term-dots"><i></i><i></i><i></i></span>
+                  <span class="term-title">weblab-ctl — status</span>
+                </div>
+                <div class="term-body">
+                  <p><span class="t-ok">➜</span> <span class="t-dim">~</span> weblab-ctl up juice-shop</p>
+                  <p class="t-gap"><span class="t-ok">✓</span> docker image <span class="t-dim">ready</span></p>
+                  <p><span class="t-ok">✓</span> local hostname <span class="t-blue">juice-shop.local</span></p>
+                  <p class="t-gap"><span class="t-ok">➜</span> <span class="t-dim">~</span> weblab-ctl status</p>
+                  <div class="t-table">
+                    <div class="t-head"><span>lab</span><span>state</span></div>
+                    <div><span>juice-shop</span><span class="t-ok">● running</span></div>
+                    <div><span>dvwa</span><span class="t-dim">○ stopped</span></div>
+                    <div><span>webgoat</span><span class="t-dim">○ stopped</span></div>
+                    <div><span>mutillidae-ii</span><span class="t-dim">○ stopped</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project reveal">
+            <div class="project-copy">
+              <div class="project-meta">
+                <span class="project-num">02</span>
+                <span class="project-badge live">Live web app</span>
+                <span class="project-cat">Web security · FastAPI</span>
+              </div>
+              <h3><span class="title-line">Payload</span><span class="title-line title-serif">Obfuscator</span></h3>
+              <p>An educational web application for exploring command obfuscation and filter-bypass techniques in authorized labs. Includes transformations, chaining, export, and a REST API. It does not execute payloads.</p>
+              <ul class="tags" aria-label="Technologies used">
+                <li>Python</li><li>FastAPI</li><li>REST API</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn-dark" href="https://hikmat-payload-obfuscator.onrender.com/" target="_blank" rel="noopener noreferrer">Launch live app <span aria-hidden="true">↗</span></a>
+                <a class="btn btn-outline" href="https://github.com/hikmat-m/payload-obfuscator" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="project-visual visual-obf" aria-hidden="true">
+              <span class="visual-tag visual-tag-light">Illustrative flow</span>
+              <div class="obf-card">
+                <div class="obf-head">
+                  <span class="obf-live"><i></i> Live web app</span>
+                  <span>transform · chain · export</span>
+                </div>
+                <div class="obf-step">
+                  <span>01 / Input</span>
+                  <code>whoami</code>
+                </div>
+                <div class="obf-arrow">quote-split</div>
+                <div class="obf-step obf-step-hot">
+                  <span>02 / Obfuscated</span>
+                  <code>w'h'o'a'm'i</code>
+                </div>
+                <div class="obf-arrow">chain + export</div>
+                <div class="obf-step">
+                  <span>03 / Output</span>
+                  <code class="obf-code-soft">export / REST API</code>
+                </div>
+                <p class="obf-note">Educational use only — payloads are never executed.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project reveal">
+            <div class="project-copy">
+              <div class="project-meta">
+                <span class="project-num">03</span>
+                <span class="project-badge">Cryptography</span>
+                <span class="project-cat">Cryptanalysis · Python</span>
+              </div>
+              <h3><span class="title-line">Vigenère</span><span class="title-line title-serif">Cryptanalysis</span></h3>
+              <p>A dependency-free Python CLI for known-plaintext Vigenère cipher analysis and key recovery, designed for educational cryptography and CTF challenges.</p>
+              <ul class="tags" aria-label="Technologies used">
+                <li>Python</li><li>Cryptography</li><li>CTF</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn-dark" href="https://github.com/hikmat-m/vigenere-known-plaintext" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="project-visual visual-cipher" aria-hidden="true">
+              <span class="visual-tag">Illustrative attack</span>
+              <div class="cipher-card">
+                <div class="cipher-head"><span>Known-plaintext attack</span><span>VIG / 01</span></div>
+                <div class="cipher-row">
+                  <span class="cipher-label">Cipher</span>
+                  <div class="cipher-letters"><b>L</b><b>X</b><b>F</b><b>O</b><b>P</b></div>
+                </div>
+                <div class="cipher-row">
+                  <span class="cipher-label">Known</span>
+                  <div class="cipher-letters"><b>A</b><b>T</b><b>T</b><b>A</b><b>C</b></div>
+                </div>
+                <div class="cipher-op">C − P = K</div>
+                <div class="cipher-row cipher-row-key">
+                  <span class="cipher-label">Key</span>
+                  <div class="cipher-letters"><b>L</b><b>E</b><b>M</b><b>O</b><b>N</b></div>
+                </div>
+                <div class="cipher-result">
+                  <span>Key recovered</span>
+                  <strong>LEMON</strong>
+                  <span class="cipher-check">✓</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-foot reveal">
+          <a class="text-link" href="https://github.com/hikmat-m?tab=repositories" target="_blank" rel="noopener noreferrer">See more on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 LABS ============ -->
+    <section class="section labs" id="learning">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="k-num">04</span> Practical learning <span class="k-sep">/</span> Hands-on labs</p>
+          <h2 class="section-title">Learning by <em>doing.</em></h2>
+          <p class="section-intro">My lab work is ongoing. Completed modules and rooms are distinct from training paths still in progress.</p>
+        </header>
+
+        <div class="lab-grid reveal">
+          <a class="lab-card lab-htb" href="https://profile.hackthebox.com/profile/01a09188-1f31-706c-b85a-f3b800cbbb9e" target="_blank" rel="noopener noreferrer">
+            <div class="lab-top">
+              <span class="lab-mark">HTB<span>.</span></span>
+              <span class="lab-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="lab-content">
+              <h3>Hack The Box</h3>
+              <p>Academy training in web requests, web applications, XSS, penetration testing fundamentals, and other topics. Working toward deeper web and infrastructure testing skills.</p>
+            </div>
+            <div class="lab-foot"><span>Academy + practice</span><span>View profile</span></div>
+          </a>
+
+          <a class="lab-card lab-thm" href="https://tryhackme.com/p/hmat" target="_blank" rel="noopener noreferrer">
+            <div class="lab-top">
+              <span class="lab-mark">THM<span>.</span></span>
+              <span class="lab-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="lab-content">
+              <h3>TryHackMe</h3>
+              <p>Hands-on rooms and CTF-style challenges covering enumeration, Linux, web vulnerabilities, and problem solving. Continuing the Jr Penetration Tester learning path.</p>
+            </div>
+            <div class="lab-foot"><span>Rooms + challenges</span><span>View profile</span></div>
+          </a>
+        </div>
+        <p class="fine-print reveal">Training profiles reflect learning activity, not professional certifications or client engagements.</p>
+      </div>
+    </section>
+
+    <!-- ============ 05 WRITING ============ -->
+    <section class="section writing" id="articles">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="k-num">05</span> Technical writing <span class="k-sep">/</span> Articles</p>
+          <h2 class="section-title">Notes from <em>the field.</em></h2>
+          <p class="section-intro">Practical security writing, lessons from labs, and ideas worth documenting.</p>
+        </header>
+
+        <article class="article-card reveal">
+          <div class="article-main">
+            <p class="article-meta"><span class="article-dot" aria-hidden="true"></span> Medium <span class="meta-sep">/</span> Penetration testing</p>
+            <h3><span class="article-title-line">I’m In. What’s Next?</span><em>A Pentester’s Guide to High-Value Files After Initial Access</em></h3>
+            <p>A practical look at where to focus after gaining initial access during an authorized penetration test.</p>
+            <a class="btn btn-dark" href="https://medium.com/@hikmat.mammadlii/im-in-what-s-next-a-pentester-s-guide-to-high-value-files-after-initial-access-246a304f9993" target="_blank" rel="noopener noreferrer">Read article <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="article-aside">
+            <div>
+              <span class="article-quote" aria-hidden="true">“</span>
+              <p class="article-aside-label">After initial access</p>
+              <ol class="article-steps">
+                <li>Initial access</li>
+                <li>Situational awareness</li>
+                <li>High-value files</li>
+              </ol>
+            </div>
+            <a class="aside-link" href="https://medium.com/@hikmat.mammadlii" target="_blank" rel="noopener noreferrer">More writing on Medium <span aria-hidden="true">↗</span></a>
+          </div>
         </article>
       </div>
-      <a class="text-link" href="https://medium.com/@hikmat.mammadlii" target="_blank" rel="noopener noreferrer">More writing on Medium <span aria-hidden="true">↗</span></a>
     </section>
-    <div class="section-rule container"><span>06 — PUBLICATION</span><span>RESEARCH</span></div>
-    <section id="research" class="section container research-layout"><div><p class="section-kicker">/ RESEARCH</p><h2>Thinking beyond<br><span class="muted-heading">the lab.</span></h2></div><article class="research-card"><span class="research-year">2025 · CO-AUTHORED PUBLICATION</span><h3>Adaptive Cross-Platform Threat Correlation Layer (ACTCL)</h3><p>A cybersecurity approach to detecting distributed digital violence across social media platforms, published in the UNEC Journal of Computer Science and Digital Technologies.</p><a class="text-link" href="https://doi.org/10.30546/UNECCSDT.2025.02.1014" target="_blank" rel="noopener noreferrer">Read the publication <span aria-hidden="true">↗</span></a></article></section>
-    <div class="section-rule container"><span>07 — BACKGROUND</span><span>EXPERIENCE & EDUCATION</span></div>
-    <section id="experience" class="section container"><div class="section-heading"><div><p class="section-kicker">/ BACKGROUND</p><h2>Where I've been.<br><span class="muted-heading">Where I'm going.</span></h2></div></div>
-      <div class="timeline"><div class="timeline-row"><span class="timeline-date">JUL–DEC 2026</span><div><h3>Red Team Trainee</h3><p>Azerbaijan Cyber Security Center</p><span>Offensive security training and hands-on technical development</span></div><span class="timeline-icon" aria-hidden="true">↗</span></div><div class="timeline-row"><span class="timeline-date">2025 — 2026</span><div><h3>Data Steward</h3><p>Veeva Systems</p><span>Data quality, research, and structured information management</span></div><span class="timeline-icon" aria-hidden="true">↗</span></div><div class="timeline-row"><span class="timeline-date">PREVIOUS ROLES</span><div><h3>Project & Community Coordination</h3><p>Gender Hub Azerbaijan · Dəstəkçi İcma Mərkəzi · AIESEC</p><span>Project coordination, communication, and cross-functional collaboration</span></div><span class="timeline-icon" aria-hidden="true">↗</span></div></div>
-      <div class="education-grid"><div class="education-card"><span>EDUCATION / 01</span><h3>BASc, Computer Engineering</h3><p>Azerbaijan State University of Oil and Industry</p><small>2021 — 2025</small></div><div class="education-card"><span>EDUCATION / 02</span><h3>Master's, Management Information Systems</h3><p>UNEC — Azerbaijan State University of Economics</p><small>2025 — PRESENT</small></div></div>
+
+    <!-- ============ 06 RESEARCH ============ -->
+    <section class="section research" id="research">
+      <div class="container research-grid">
+        <div class="research-intro reveal">
+          <p class="kicker"><span class="k-num">06</span> Publication <span class="k-sep">/</span> Research</p>
+          <h2 class="research-title">Thinking beyond <em>the lab.</em></h2>
+        </div>
+        <article class="research-card reveal" data-delay="1">
+          <span class="research-meta">2025 · Co-authored publication</span>
+          <h3>Adaptive Cross-Platform Threat Correlation Layer <span>(ACTCL)</span></h3>
+          <p>A cybersecurity approach to detecting distributed digital violence across social media platforms, published in the UNEC Journal of Computer Science and Digital Technologies.</p>
+          <a class="btn btn-acid" href="https://doi.org/10.30546/UNECCSDT.2025.02.1014" target="_blank" rel="noopener noreferrer">Read the publication <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
     </section>
-    <section id="contact" class="contact-section"><div class="container contact-content"><p class="section-kicker">/ CONNECT</p><h2>Let's talk<br><span>security<span class="period">.</span></span></h2><p>Interested in junior penetration testing opportunities, technical collaboration, and thoughtful security research.</p><div class="contact-links"><a href="https://www.linkedin.com/in/hikmat-mammadli/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/hikmat-m" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://tryhackme.com/p/hmat" target="_blank" rel="noopener noreferrer">TryHackMe ↗</a><a href="https://profile.hackthebox.com/profile/01a09188-1f31-706c-b85a-f3b800cbbb9e" target="_blank" rel="noopener noreferrer">Hack The Box ↗</a></div></div></section>
+
+    <!-- ============ 07 EXPERIENCE ============ -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker"><span class="k-num">07</span> Background <span class="k-sep">/</span> Experience &amp; education</p>
+          <h2 class="section-title">Where I've been.<br><em>Where I'm going.</em></h2>
+        </header>
+
+        <div class="timeline reveal">
+          <div class="timeline-row">
+            <span class="timeline-date">Jul–Dec 2026</span>
+            <div class="timeline-main">
+              <h3>Red Team Trainee</h3>
+              <p class="timeline-org">Azerbaijan Cyber Security Center</p>
+            </div>
+            <p class="timeline-desc">Offensive security training and hands-on technical development</p>
+            <span class="timeline-icon" aria-hidden="true">↗</span>
+          </div>
+          <div class="timeline-row">
+            <span class="timeline-date">2025 — 2026</span>
+            <div class="timeline-main">
+              <h3>Data Steward</h3>
+              <p class="timeline-org">Veeva Systems</p>
+            </div>
+            <p class="timeline-desc">Data quality, research, and structured information management</p>
+            <span class="timeline-icon" aria-hidden="true">↗</span>
+          </div>
+          <div class="timeline-row">
+            <span class="timeline-date">Previous roles</span>
+            <div class="timeline-main">
+              <h3>Project &amp; Community Coordination</h3>
+              <p class="timeline-org">Gender Hub Azerbaijan · Dəstəkçi İcma Mərkəzi · AIESEC</p>
+            </div>
+            <p class="timeline-desc">Project coordination, communication, and cross-functional collaboration</p>
+            <span class="timeline-icon" aria-hidden="true">↗</span>
+          </div>
+        </div>
+
+        <h3 class="education-title reveal">Education</h3>
+        <div class="education-grid reveal">
+          <div class="education-card">
+            <div class="edu-top"><span>Education / 01</span><span>2021 — 2025</span></div>
+            <h3>BASc, Computer Engineering</h3>
+            <p>Azerbaijan State University of Oil and Industry</p>
+          </div>
+          <div class="education-card">
+            <div class="edu-top"><span>Education / 02</span><span>2025 — Present</span></div>
+            <h3>Master's, Management Information Systems</h3>
+            <p>UNEC — Azerbaijan State University of Economics</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <p class="kicker reveal"><span class="k-num">08</span> Connect <span class="k-sep">/</span> Let's talk</p>
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <h2 class="contact-title">Let's talk <em>security.</em></h2>
+            <p class="contact-lead">Interested in junior penetration testing opportunities, technical collaboration, and thoughtful security research.</p>
+          </div>
+          <div class="contact-links reveal" data-delay="1">
+            <a class="contact-link" href="https://www.linkedin.com/in/hikmat-mammadli/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link-top"><span>01 / Network</span><span>Professional profile</span></span>
+              <strong>LinkedIn <span aria-hidden="true">↗</span></strong>
+            </a>
+            <a class="contact-link" href="https://github.com/hikmat-m" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link-top"><span>02 / Code</span><span>Projects &amp; source</span></span>
+              <strong>GitHub <span aria-hidden="true">↗</span></strong>
+            </a>
+            <a class="contact-link" href="https://tryhackme.com/p/hmat" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link-top"><span>03 / Labs</span><span>Hands-on rooms</span></span>
+              <strong>TryHackMe <span aria-hidden="true">↗</span></strong>
+            </a>
+            <a class="contact-link" href="https://profile.hackthebox.com/profile/01a09188-1f31-706c-b85a-f3b800cbbb9e" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link-top"><span>04 / Labs</span><span>Academy &amp; practice</span></span>
+              <strong>Hack The Box <span aria-hidden="true">↗</span></strong>
+            </a>
+          </div>
+        </div>
+        <div class="contact-foot reveal">
+          <span>Baku, Azerbaijan · UTC+4</span>
+          <span>Open to junior pentest roles · Collaboration · Research</span>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="footer container"><span>© <span id="year">2026</span> HIKMAT MAMMADLI</span><span>BUILT WITH CURIOSITY · TEST RESPONSIBLY</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand"><i aria-hidden="true"></i> © <span id="year">2026</span> Hikmat Mammadli</span>
+      <span>Built with curiosity · Test responsibly</span>
+      <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
 </body>
 </html>
