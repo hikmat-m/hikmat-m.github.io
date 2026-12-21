@@ -1,18 +1,22 @@
 # Hikmat Mammadli — Security Portfolio
 
-Personal portfolio for **Hikmat Mammadli**, Red Team Trainee and aspiring penetration tester.
+Personal portfolio for **Hikmat Mammadli**, early-career cybersecurity candidate focused on AppSec, identity security, threat intelligence and defensive security development.
 
 **Live website:** https://hikmat-m.github.io/
 
 ## About
 
-A responsive, accessible static site showcasing original security projects, authorized lab training, published research, experience, and education.
+A responsive, accessible static site showcasing selected technical projects and team contributions, dated lab milestones, certifications, published research, experience, and education.
 
 ### Featured projects
 
 - [weblab-ctl](https://github.com/hikmat-m/weblab-ctl) — Docker-based vulnerable web lab automation
-- [payload-obfuscator](https://github.com/hikmat-m/payload-obfuscator) — educational command obfuscation exploration tool
+- PROTEUS — private team capstone for brand-abuse and lookalike-domain intelligence
 - [vigenere-known-plaintext](https://github.com/hikmat-m/vigenere-known-plaintext) — Vigenère known-plaintext cryptanalysis CLI
+
+## Learning and credentials
+
+Includes CRTA, ISC2 CC and IBM SkillsBuild, plus dated progress in PortSwigger, TryHackMe, HTB Academy, pwn.college, SC-300 and AWS IAM training, and the Freshers CTF team result. Completed training and ongoing learning paths are labeled separately.
 
 ## Design
 
